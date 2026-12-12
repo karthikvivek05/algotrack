@@ -1,0 +1,257 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AlgoTrack · NeetCode 250</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:#172336;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--green:#087d69;--line:#e2e7ed;--muted:#66758b}button,input,select,textarea,.btn{font:inherit;color:inherit}button,select,.btn{cursor:pointer}button,a,.btn{transition:background .15s,color .15s}button{border:0;background:none;padding:0}a{text-decoration:none;color:inherit}svg{width:18px;height:18px;vertical-align:middle;flex:none}.flex,nav,.btn,.icon,.group,.name,.tools,.logo,.tabs{display:flex;align-items:center;gap:10px}.wrap{width:min(1140px,92%);margin:auto}.push{margin-left:auto}header{background:#111f30;color:white}nav{height:68px}.logo{font-weight:720;font-size:21px;letter-spacing:-.7px;margin-right:44px}.logo svg{width:33px;height:33px;color:#53dfbd}.tabs{height:100%;gap:25px}.tabs button{display:flex;align-items:center;gap:8px;height:100%;color:#b3becc;font-weight:550;border-bottom:3px solid transparent;padding:3px 4px 0}.tabs .active{border-color:#58dfbc;color:#67e6c6}nav button:hover{color:white}.icon{justify-content:center;width:34px;height:34px;border-radius:8px;color:#8491a4}.icon:hover{background:#edf2f7;color:#22374a}header .icon{color:#cdd6e3}header .icon:hover{background:#283749}.heading{margin:33px 0 22px}h1,h2,h3,p{margin:0}h1{font-size:31px;letter-spacing:-1.2px}h2{font-size:21px;letter-spacing:-.55px}h3{font-size:16px;letter-spacing:-.25px}.muted,small{color:var(--muted)}small{font-size:13px}.cards{display:grid;grid-template-columns:1.45fr 1fr;gap:20px}.card,details,dialog{border-radius:15px;border:1px solid var(--line);background:white;box-shadow:0 2px 4px #20334a04}.progress{display:flex;align-items:center;padding:26px 30px;gap:30px}.ring{position:relative;display:grid;place-items:center;width:132px;height:132px;flex:none;border-radius:100%;background:conic-gradient(#12b796 var(--pct),#ecf0f4 0)}.ring div{background:white;width:112px;height:112px;border-radius:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}.ring b{font-size:31px;letter-spacing:-1px}.levels{flex:1}.levels h3{margin-bottom:18px}.levels .flex{font-size:13px;margin-top:13px;font-weight:550}.track{height:6px;background:#edf1f5;border-radius:8px;overflow:hidden;flex:1}.track i{display:block;height:100%;background:var(--c,#0cb794);border-radius:8px}.Easy{--c:#14b68b;--ink:#047e61;--bg:#e3f8f0}.Medium{--c:#f5a622;--ink:#a46207;--bg:#fff3d9}.Hard{--c:#ef6573;--ink:#cc4152;--bg:#ffe9ee}.levels label{width:62px;color:var(--ink)}.count{width:54px;text-align:right;font-variant-numeric:tabular-nums}.revision{position:relative;overflow:hidden;background:linear-gradient(115deg,#102e38,#0b4948);color:white;padding:24px 26px;border:0}.revision>*{position:relative}.revision .art{position:absolute;bottom:0;right:0;height:100%;width:auto;max-width:68%}.revision h3 svg{color:#61e4c4}.revision strong{font-size:34px;letter-spacing:-1px}.revision p{margin:12px 0 18px;color:#d8efeb}.revision strong{color:white;margin-right:5px}.btn,select,input,textarea{background:white;border:1px solid #dbe1e9;border-radius:9px;padding:0 13px;height:39px;font-size:14px}.btn{font-weight:550;justify-content:center;white-space:nowrap}.btn:hover,select:hover{background:#f4f7fa}.primary,.chosen{background:var(--green);color:white;border-color:transparent}.primary:hover,.chosen:hover{background:#066956}.mint{background:#76efd0;color:#103a38;border:none;height:36px;font-size:13px}.mint:hover{background:#9ff8df}.tools{margin:32px 0 17px;flex-wrap:wrap}.tools h2{margin-right:auto}.search{position:relative}.search svg{position:absolute;left:12px;top:11px;color:#7a8799}.search input{padding-left:38px;width:235px}select{max-width:171px}details{margin-bottom:13px;overflow:hidden;border-radius:12px}summary{cursor:pointer;list-style:none;padding:16px 21px;font-weight:620;font-size:16px}summary::-webkit-details-marker{display:none}.topic{background:#def6f1;color:#098573;padding:7px;display:grid;place-items:center;border-radius:8px}.group .track{flex:0 1 100px}.group small{font-weight:500;margin-right:9px}details[open] .chev{transform:rotate(180deg)}.row{display:grid;grid-template-columns:64px minmax(0,1fr) 16% 18% 68px 62px;align-items:center;border-top:1px solid #e9edf2;min-height:53px;padding:0 13px;gap:6px}.row:hover{background:#fafcfd}.row>*:first-child,.row>*:nth-child(n+5){justify-self:center}.row.head{min-height:37px;background:#f7f9fc;color:#67758a;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.7px}.name{gap:6px;font-weight:520;padding:10px 0}.name button{text-align:left;line-height:1.45}.name button:hover,a:hover,.link,.marked{color:var(--green)}.name a{color:#95a2b4;padding:4px}.name a:hover{color:var(--green)}.name svg{width:14px;height:14px}.badge{background:var(--bg);color:var(--ink);padding:4px 10px;border-radius:10px;font-size:12px;font-weight:570;justify-self:start}.check{width:19px;height:19px;border:1.6px solid #b6c1cd;border-radius:6px;display:grid;place-items:center}.check:hover{border-color:var(--green)}.done{background:#0aa483;border-color:#0aa483;color:white}.done svg{width:15px;height:15px}.due{color:#ba571c;font-weight:600}.empty{text-align:center;padding:48px 18px}.empty p,p.hint{line-height:1.55;color:var(--muted);margin:9px 0 16px}.empty button{margin:auto}footer{text-align:center;padding:22px 0 40px;color:var(--muted);font-size:12px}dialog{width:min(460px,94%);padding:24px;color:inherit}dialog::backdrop{background:#101e3275;backdrop-filter:blur(3px)}dialog label{display:block;margin:18px 0 7px;font-weight:600}dialog input,textarea{width:100%}textarea{padding:12px;height:115px;resize:vertical}.actions{margin-top:20px;flex-wrap:wrap}.queue{padding:18px;margin:12px 0;flex-wrap:wrap}.queue div:first-child{flex:1;min-width:190px}.queue small{display:block;margin-top:6px}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#14283c;color:white;border-radius:12px;padding:15px 20px;width:max-content;max-width:95%;box-shadow:0 5px 25px #0002}#toast a,#toast button{color:#75ebce;font-weight:600;margin-left:10px}button:focus-visible,a:focus-visible,input:focus,textarea:focus{outline:2px solid #22bda2;outline-offset:2px}
+@media(max-width:940px){.progress{padding:18px;gap:15px}.cards{grid-template-columns:1.3fr 1fr}.tools h2{width:100%}.logo{margin-right:10px}.tabs{gap:12px}.search{flex:1}.search input{width:100%}}
+@media(max-width:760px){nav{flex-wrap:wrap;height:auto;padding-top:13px}.tabs{order:3;width:100%;height:43px;gap:20px}.cards{grid-template-columns:1fr;gap:12px}.ring{width:98px;height:98px}.ring div{width:82px;height:82px}.ring b{font-size:25px}.progress{padding:16px 12px;gap:14px}.levels .flex{gap:4px}.revision{padding:18px}.revision p{margin:5px 0 10px}.heading{margin:21px 0 15px}h1{font-size:25px}.heading small{font-size:12px}.heading svg{display:none}.tools{margin-top:23px;gap:7px}.search{flex-basis:100%}.tools select{flex:1;min-width:0;max-width:100%;padding:0 6px;font-size:13px}.tools .btn{padding:0 9px}.tools .btn span,.group .track,.row>*:nth-child(4){display:none}.row{grid-template-columns:25px 1fr 61px 27px 27px;padding:0 8px;gap:4px;font-size:13px}.row.head{font-size:0}.head>*:nth-child(2),.head>*:nth-child(3){font-size:10px}.badge{font-size:11px;padding:4px 6px}.name{gap:0}.group{font-size:14px;padding:13px 10px;gap:7px}.group small{white-space:nowrap;margin:0}.tabs button{font-size:13px}.queue .push{margin-left:0}}
+.notebook{display:grid;grid-template-columns:282px minmax(0,1fr);gap:18px;--height:clamp(440px,68vh,850px)}
+.notebook aside{padding:17px 12px;display:flex;flex-direction:column;height:var(--height)}
+.notebook h3{margin:2px 6px 14px}.notebook input{width:100%}
+#topics{overflow:auto;margin-top:12px}#topics button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 10px;border-radius:8px;text-align:left;gap:4px}
+#topics button:hover{background:#f4f7fa}#topics button[aria-pressed=true]{background:#def6f1;color:#076d5c;font-weight:600}
+#topics i{border-radius:50%;background:#11aa87;width:7px;height:7px;flex:none}
+#paper{height:var(--height);display:flex;flex-direction:column;padding:0 24px}.paperTitle{padding:20px 0;border-bottom:1px solid var(--line)}.paperTitle h2{margin-bottom:4px}
+#topicBody{flex:1;resize:none;border:0;outline-offset:0;padding:18px 2px;font-size:16px;line-height:1.7}
+.paperFoot{padding:14px 0;border-top:1px solid var(--line)}#saveStatus{color:var(--green)}
+@media(max-width:760px){.tabs{gap:6px;justify-content:space-between}.tabs button{gap:4px;padding-inline:0}.notebook{grid-template-columns:1fr;gap:12px}.notebook aside{height:178px;padding:10px}.notebook h3{display:none}#topics{margin-top:4px}#paper{padding:0 14px}.paperTitle h2{font-size:17px}.paperTitle .topic{display:none}}
+@media(max-width:440px){.tabs svg{display:none}.tabs button{font-size:12px}}
+@property --pct{syntax:"<percentage>";inherits:false;initial-value:0%}
+@keyframes panelIn{from{opacity:0;transform:translateY(12px) scale(.976)}}
+@keyframes dim{from{opacity:0}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,12px)}}
+@keyframes trail{to{stroke-dashoffset:-27}}
+@keyframes beacon{0%,100%{opacity:.4}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ :root{--ease:cubic-bezier(.2,.75,.25,1)}
+ .btn,.icon,.check,.topic,.chev,.name a,.mint svg,#topics button,summary,.row,select,input{transition:transform .22s var(--ease),background-color .18s,color .18s,border-color .18s,box-shadow .22s}
+ .card,details{transition:box-shadow .25s,border-color .25s}
+ .btn:active,.icon:active,.check:active,#topics button:active{transform:scale(.95)}
+ dialog[open]{animation:panelIn .24s var(--ease)}
+ dialog[open]::backdrop{animation:dim .2s}
+ #toast:not([hidden]){animation:toastIn .26s var(--ease)}
+ .revision .art path[stroke-dasharray]{animation:trail 3s linear 1}
+ .revision .art g{animation:beacon 2.2s ease-in-out 2}
+ @supports (interpolate-size:allow-keywords){
+ details::details-content{interpolate-size:allow-keywords;height:0;opacity:0;overflow:clip;transition:height .28s var(--ease),opacity .2s,content-visibility .28s allow-discrete}
+ details[open]::details-content{height:auto;opacity:1}
+ }
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .btn:hover{transform:translateY(-2px);box-shadow:0 5px 12px #14293d14}
+ .btn:active{transform:scale(.97)}
+ .mint:hover svg{transform:translateX(3px)}
+ .icon:hover,.check:hover{transform:scale(1.1)}
+ .name a:hover{transform:translate(2px,-2px)}
+ .icon[title="Revision settings"]:hover{transform:rotate(35deg)}
+ summary:hover{background:#f8fcfb}
+ summary:hover .topic{transform:scale(1.07)}
+ details:hover,.queue:hover{box-shadow:0 5px 16px #20334a09;border-color:#cfdbdf}
+ #topics button:hover{transform:translateX(2px)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<header><nav class=wrap id=nav></nav></header>
+<main class=wrap><div id=overview></div><div id=tools class=tools></div><section id=list></section><footer id=foot></footer></main>
+<dialog id=modal></dialog><div id=toast role=status hidden></div><input hidden type=file accept=".json" id=file>
+<script>
+const $=id=>document.getElementById(id),paths={
+logo:'M2 7L12 2L22 7L12 12Z M2 12L12 17L22 12 M2 17L12 22L22 17',
+list:'M9 5H21M9 12H21M9 19H21M3 5h1M3 12h1M3 19h1',
+repeat:'M4 10a8 8 0 1 1 1 7M4 4v6h6M12 8v5l3 2',
+settings:'M10 2h4l.7 2.5 2 .9 2.4-1.1 2 3.5-1.9 2V14l1.9 2-2 3.5-2.4-1.1-2 .9L14 22h-4l-.7-2.7-2-.9-2.4 1.1-2-3.5 1.9-2V9.8l-1.9-2 2-3.5 2.4 1.1 2-.9ZM15.5 12a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0',
+calendar:'M3 5h18v16H3zM7 3v4M17 3v4M3 10h18M8 15h2',
+arrow:'M4 12h16m-6-6 6 6-6 6',search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6',
+save:'M6 3h12v18l-6-4-6 4Z',code:'M8 6l-6 6 6 6M16 6l6 6-6 6',down:'M6 9l6 6 6-6',
+external:'M14 4h6v6M20 4l-10 10M10 5H4v15h15v-6',note:'M4 3h16v12l-6 6H4ZM14 21v-6h6M8 8h8M8 12h4',check:'M4 12l5 5L20 6',close:'M6 6l12 12M18 6L6 18',backup:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5'}
+function svg(k,fill=false){return `<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="${fill?'currentColor':'none'}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`}
+const art=`<svg class=art viewBox="0 0 306 190" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><defs><linearGradient id=g x2="0" y2="1"><stop stop-color="#65ebc2"/><stop offset="1" stop-color="#13796e"/></linearGradient></defs><circle cx="214" cy="85" r="64" fill="#60dabe" opacity=".08"/><circle cx="214" cy="85" r="48" fill="#60dabe" opacity=".08"/><path fill="#277669" d="M30 190l108-94 30 22 72-34 28 20 38-45v131"/><path fill="#1f625f" d="M110 190l108-123 88 89v34"/><path fill="url(#g)" d="M54 190l89-58 21-14 54-51-23 52-24 18-17 53"/><path fill="#94f5d7" d="M180 103l38-36 30 31-20-10-7 7-7-12-16 19 2-11"/><path fill="#0f554f" d="M75 190l68-58 31 25 35-18 28 8 69-44v87"/><path fill="#0a383d" d="M78 190l56-28 44 13 76-26 52 15v26"/><path stroke="#d8fff2" stroke-width="2" d="M218 67V26"/><path fill="#63ffd2" d="M219 27q12-5 29 4l-9 6 8 8q-15-8-28-3"/><path stroke="#89f1d6" stroke-width="1.7" stroke-dasharray="4 5" fill="none" d="M102 190Q195 167 166 153T187 121T218 68"/><g fill="#9fead8"><circle cx="120" cy="68" r="2"/><circle cx="273" cy="44" r="1.6"/><path d="M161 33l1 6 5 1-5 1-1 6-1-6-5-1 5-1zM268 74l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/></g></svg>`
+const data=[["Arrays & Hashing", "Concatenation of Array", "Easy"], ["Arrays & Hashing", "Contains Duplicate", "Easy"], ["Arrays & Hashing", "Valid Anagram", "Easy"], ["Arrays & Hashing", "Two Sum", "Easy"], ["Arrays & Hashing", "Longest Common Prefix", "Easy"], ["Arrays & Hashing", "Group Anagrams", "Medium"], ["Arrays & Hashing", "Remove Element", "Easy"], ["Arrays & Hashing", "Majority Element", "Easy"], ["Arrays & Hashing", "Design HashSet", "Easy"], ["Arrays & Hashing", "Design HashMap", "Medium"], ["Arrays & Hashing", "Sort an Array", "Medium"], ["Arrays & Hashing", "Sort Colors", "Medium"], ["Arrays & Hashing", "Top K Frequent Elements", "Medium"], ["Arrays & Hashing", "Encode and Decode Strings", "Medium"], ["Arrays & Hashing", "Range Sum Query 2D - Immutable", "Medium"], ["Arrays & Hashing", "Product of Array Except Self", "Medium"], ["Arrays & Hashing", "Valid Sudoku", "Medium"], ["Arrays & Hashing", "Longest Consecutive Sequence", "Medium"], ["Arrays & Hashing", "Best Time to Buy and Sell Stock II", "Medium"], ["Arrays & Hashing", "Majority Element II", "Medium"], ["Arrays & Hashing", "Subarray Sum Equals K", "Medium"], ["Arrays & Hashing", "First Missing Positive", "Hard"], ["Two Pointers", "Reverse String", "Easy"], ["Two Pointers", "Valid Palindrome", "Easy"], ["Two Pointers", "Valid Palindrome II", "Easy"], ["Two Pointers", "Merge Strings Alternately", "Easy"], ["Two Pointers", "Merge Sorted Array", "Easy"], ["Two Pointers", "Remove Duplicates from Sorted Array", "Easy"], ["Two Pointers", "Two Sum II - Input Array Is Sorted", "Medium"], ["Two Pointers", "3Sum", "Medium"], ["Two Pointers", "4Sum", "Medium"], ["Two Pointers", "Rotate Array", "Medium"], ["Two Pointers", "Container With Most Water", "Medium"], ["Two Pointers", "Boats to Save People", "Medium"], ["Two Pointers", "Trapping Rain Water", "Hard"], ["Sliding Window", "Contains Duplicate II", "Easy"], ["Sliding Window", "Best Time to Buy and Sell Stock", "Easy"], ["Sliding Window", "Longest Substring Without Repeating Characters", "Medium"], ["Sliding Window", "Longest Repeating Character Replacement", "Medium"], ["Sliding Window", "Permutation in String", "Medium"], ["Sliding Window", "Minimum Size Subarray Sum", "Medium"], ["Sliding Window", "Find K Closest Elements", "Medium"], ["Sliding Window", "Minimum Window Substring", "Hard"], ["Sliding Window", "Sliding Window Maximum", "Hard"], ["Binary Search", "Binary Search", "Easy"], ["Binary Search", "Search Insert Position", "Easy"], ["Binary Search", "Guess Number Higher or Lower", "Easy"], ["Binary Search", "Sqrt(x)", "Easy"], ["Binary Search", "Search a 2D Matrix", "Medium"], ["Binary Search", "Koko Eating Bananas", "Medium"], ["Binary Search", "Capacity to Ship Packages Within D Days", "Medium"], ["Binary Search", "Find Minimum in Rotated Sorted Array", "Medium"], ["Binary Search", "Search in Rotated Sorted Array", "Medium"], ["Binary Search", "Search in Rotated Sorted Array II", "Medium"], ["Binary Search", "Time Based Key Value Store", "Medium"], ["Binary Search", "Split Array Largest Sum", "Hard"], ["Binary Search", "Median of Two Sorted Arrays", "Hard"], ["Binary Search", "Find in Mountain Array", "Hard"], ["Linked List", "Reverse Linked List", "Easy"], ["Linked List", "Merge Two Sorted Lists", "Easy"], ["Linked List", "Linked List Cycle", "Easy"], ["Linked List", "Reorder List", "Medium"], ["Linked List", "Remove Nth Node From End of List", "Medium"], ["Linked List", "Copy List with Random Pointer", "Medium"], ["Linked List", "Add Two Numbers", "Medium"], ["Linked List", "Find the Duplicate Number", "Medium"], ["Linked List", "Reverse Linked List II", "Medium"], ["Linked List", "Design Circular Queue", "Medium"], ["Linked List", "LRU Cache", "Medium"], ["Linked List", "LFU Cache", "Hard"], ["Linked List", "Merge k Sorted Lists", "Hard"], ["Linked List", "Reverse Nodes in k-Group", "Hard"], ["Stack", "Baseball Game", "Easy"], ["Stack", "Valid Parentheses", "Easy"], ["Stack", "Implement Stack Using Queues", "Easy"], ["Stack", "Implement Queue using Stacks", "Easy"], ["Stack", "Min Stack", "Medium"], ["Stack", "Evaluate Reverse Polish Notation", "Medium"], ["Stack", "Asteroid Collision", "Medium"], ["Stack", "Daily Temperatures", "Medium"], ["Stack", "Online Stock Span", "Medium"], ["Stack", "Car Fleet", "Medium"], ["Stack", "Simplify Path", "Medium"], ["Stack", "Decode String", "Medium"], ["Stack", "Maximum Frequency Stack", "Hard"], ["Stack", "Largest Rectangle in Histogram", "Hard"], ["Trees", "Binary Tree Inorder Traversal", "Easy"], ["Trees", "Binary Tree Preorder Traversal", "Easy"], ["Trees", "Binary Tree Postorder Traversal", "Easy"], ["Trees", "Invert Binary Tree", "Easy"], ["Trees", "Maximum Depth of Binary Tree", "Easy"], ["Trees", "Diameter of Binary Tree", "Easy"], ["Trees", "Balanced Binary Tree", "Easy"], ["Trees", "Same Tree", "Easy"], ["Trees", "Subtree of Another Tree", "Easy"], ["Trees", "Lowest Common Ancestor of a Binary Search Tree", "Medium"], ["Trees", "Insert into a Binary Search Tree", "Medium"], ["Trees", "Delete Node in a BST", "Medium"], ["Trees", "Binary Tree Level Order Traversal", "Medium"], ["Trees", "Binary Tree Right Side View", "Medium"], ["Trees", "Construct Quad Tree", "Medium"], ["Trees", "Count Good Nodes in Binary Tree", "Medium"], ["Trees", "Validate Binary Search Tree", "Medium"], ["Trees", "Kth Smallest Element in a BST", "Medium"], ["Trees", "Construct Binary Tree from Preorder and Inorder Traversal", "Medium"], ["Trees", "House Robber III", "Medium"], ["Trees", "Delete Leaves With a Given Value", "Medium"], ["Trees", "Binary Tree Maximum Path Sum", "Hard"], ["Trees", "Serialize and Deserialize Binary Tree", "Hard"], ["Tries", "Implement Trie (Prefix Tree)", "Medium"], ["Tries", "Design Add and Search Words Data Structure", "Medium"], ["Tries", "Extra Characters in a String", "Medium"], ["Tries", "Word Search II", "Hard"], ["Backtracking", "Sum of All Subset XOR Totals", "Easy"], ["Backtracking", "Subsets", "Medium"], ["Backtracking", "Combination Sum", "Medium"], ["Backtracking", "Combination Sum II", "Medium"], ["Backtracking", "Combinations", "Medium"], ["Backtracking", "Permutations", "Medium"], ["Backtracking", "Subsets II", "Medium"], ["Backtracking", "Permutations II", "Medium"], ["Backtracking", "Generate Parentheses", "Medium"], ["Backtracking", "Word Search", "Medium"], ["Backtracking", "Palindrome Partitioning", "Medium"], ["Backtracking", "Letter Combinations of a Phone Number", "Medium"], ["Backtracking", "Matchsticks to Square", "Medium"], ["Backtracking", "Partition to K Equal Sum Subsets", "Medium"], ["Backtracking", "N-Queens", "Hard"], ["Backtracking", "N-Queens II", "Hard"], ["Backtracking", "Word Break II", "Hard"], ["Heap / Priority Queue", "Kth Largest Element in a Stream", "Easy"], ["Heap / Priority Queue", "Last Stone Weight", "Easy"], ["Heap / Priority Queue", "K Closest Points to Origin", "Medium"], ["Heap / Priority Queue", "Kth Largest Element in an Array", "Medium"], ["Heap / Priority Queue", "Task Scheduler", "Medium"], ["Heap / Priority Queue", "Design Twitter", "Medium"], ["Heap / Priority Queue", "Single-Threaded CPU", "Medium"], ["Heap / Priority Queue", "Reorganize String", "Medium"], ["Heap / Priority Queue", "Longest Happy String", "Medium"], ["Heap / Priority Queue", "Car Pooling", "Medium"], ["Heap / Priority Queue", "Find Median from Data Stream", "Hard"], ["Heap / Priority Queue", "IPO", "Hard"], ["Graphs", "Island Perimeter", "Easy"], ["Graphs", "Verifying an Alien Dictionary", "Easy"], ["Graphs", "Find the Town Judge", "Easy"], ["Graphs", "Number of Islands", "Medium"], ["Graphs", "Max Area of Island", "Medium"], ["Graphs", "Clone Graph", "Medium"], ["Graphs", "Walls and Gates", "Medium"], ["Graphs", "Rotting Oranges", "Medium"], ["Graphs", "Pacific Atlantic Water Flow", "Medium"], ["Graphs", "Surrounded Regions", "Medium"], ["Graphs", "Open the Lock", "Medium"], ["Graphs", "Course Schedule", "Medium"], ["Graphs", "Course Schedule II", "Medium"], ["Graphs", "Graph Valid Tree", "Medium"], ["Graphs", "Course Schedule IV", "Medium"], ["Graphs", "Number of Connected Components in an Undirected Graph", "Medium"], ["Graphs", "Redundant Connection", "Medium"], ["Graphs", "Accounts Merge", "Medium"], ["Graphs", "Evaluate Division", "Medium"], ["Graphs", "Minimum Height Trees", "Medium"], ["Graphs", "Word Ladder", "Hard"], ["Advanced Graphs", "Path With Minimum Effort", "Medium"], ["Advanced Graphs", "Network Delay Time", "Medium"], ["Advanced Graphs", "Reconstruct Itinerary", "Hard"], ["Advanced Graphs", "Min Cost to Connect All Points", "Medium"], ["Advanced Graphs", "Swim in Rising Water", "Hard"], ["Advanced Graphs", "Alien Dictionary", "Hard"], ["Advanced Graphs", "Cheapest Flights Within K Stops", "Medium"], ["Advanced Graphs", "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree", "Hard"], ["Advanced Graphs", "Build a Matrix With Conditions", "Hard"], ["Advanced Graphs", "Greatest Common Divisor Traversal", "Hard"], ["1-D Dynamic Programming", "Climbing Stairs", "Easy"], ["1-D Dynamic Programming", "Min Cost Climbing Stairs", "Easy"], ["1-D Dynamic Programming", "N-th Tribonacci Number", "Easy"], ["1-D Dynamic Programming", "House Robber", "Medium"], ["1-D Dynamic Programming", "House Robber II", "Medium"], ["1-D Dynamic Programming", "Longest Palindromic Substring", "Medium"], ["1-D Dynamic Programming", "Palindromic Substrings", "Medium"], ["1-D Dynamic Programming", "Decode Ways", "Medium"], ["1-D Dynamic Programming", "Coin Change", "Medium"], ["1-D Dynamic Programming", "Maximum Product Subarray", "Medium"], ["1-D Dynamic Programming", "Word Break", "Medium"], ["1-D Dynamic Programming", "Longest Increasing Subsequence", "Medium"], ["1-D Dynamic Programming", "Partition Equal Subset Sum", "Medium"], ["1-D Dynamic Programming", "Combination Sum IV", "Medium"], ["1-D Dynamic Programming", "Perfect Squares", "Medium"], ["1-D Dynamic Programming", "Integer Break", "Medium"], ["1-D Dynamic Programming", "Stone Game III", "Hard"], ["2-D Dynamic Programming", "Unique Paths", "Medium"], ["2-D Dynamic Programming", "Unique Paths II", "Medium"], ["2-D Dynamic Programming", "Minimum Path Sum", "Medium"], ["2-D Dynamic Programming", "Longest Common Subsequence", "Medium"], ["2-D Dynamic Programming", "Last Stone Weight II", "Medium"], ["2-D Dynamic Programming", "Best Time to Buy and Sell Stock with Cooldown", "Medium"], ["2-D Dynamic Programming", "Coin Change II", "Medium"], ["2-D Dynamic Programming", "Target Sum", "Medium"], ["2-D Dynamic Programming", "Interleaving String", "Medium"], ["2-D Dynamic Programming", "Stone Game", "Medium"], ["2-D Dynamic Programming", "Stone Game II", "Medium"], ["2-D Dynamic Programming", "Longest Increasing Path in a Matrix", "Medium"], ["2-D Dynamic Programming", "Distinct Subsequences", "Hard"], ["2-D Dynamic Programming", "Edit Distance", "Hard"], ["2-D Dynamic Programming", "Burst Balloons", "Hard"], ["2-D Dynamic Programming", "Regular Expression Matching", "Hard"], ["Greedy", "Lemonade Change", "Easy"], ["Greedy", "Maximum Subarray", "Medium"], ["Greedy", "Maximum Sum Circular Subarray", "Medium"], ["Greedy", "Longest Turbulent Subarray", "Medium"], ["Greedy", "Jump Game", "Medium"], ["Greedy", "Jump Game II", "Medium"], ["Greedy", "Jump Game VII", "Medium"], ["Greedy", "Gas Station", "Medium"], ["Greedy", "Hand of Straights", "Medium"], ["Greedy", "Dota2 Senate", "Medium"], ["Greedy", "Merge Triplets to Form Target Triplet", "Medium"], ["Greedy", "Partition Labels", "Medium"], ["Greedy", "Valid Parenthesis String", "Medium"], ["Greedy", "Candy", "Medium"], ["Intervals", "Insert Interval", "Medium"], ["Intervals", "Merge Intervals", "Medium"], ["Intervals", "Non-overlapping Intervals", "Medium"], ["Intervals", "Meeting Rooms", "Easy"], ["Intervals", "Meeting Rooms II", "Medium"], ["Intervals", "Meeting Rooms III", "Hard"], ["Intervals", "Minimum Interval to Include Each Query", "Hard"], ["Bit Manipulation", "Single Number", "Easy"], ["Bit Manipulation", "Number of 1 Bits", "Easy"], ["Bit Manipulation", "Counting Bits", "Easy"], ["Bit Manipulation", "Add Binary", "Easy"], ["Bit Manipulation", "Reverse Bits", "Easy"], ["Bit Manipulation", "Missing Number", "Medium"], ["Bit Manipulation", "Sum of Two Integers", "Medium"], ["Bit Manipulation", "Reverse Integer", "Medium"], ["Bit Manipulation", "Bitwise AND of Numbers Range", "Medium"], ["Bit Manipulation", "Minimum Array End", "Medium"], ["Math & Geometry", "Excel Sheet Column Title", "Easy"], ["Math & Geometry", "Greatest Common Divisor of Strings", "Easy"], ["Math & Geometry", "Insert Greatest Common Divisors in Linked List", "Medium"], ["Math & Geometry", "Transpose Matrix", "Easy"], ["Math & Geometry", "Rotate Image", "Medium"], ["Math & Geometry", "Spiral Matrix", "Medium"], ["Math & Geometry", "Set Matrix Zeroes", "Easy"], ["Math & Geometry", "Happy Number", "Easy"], ["Math & Geometry", "Plus One", "Easy"], ["Math & Geometry", "Roman to Integer", "Medium"], ["Math & Geometry", "Pow(x, n)", "Medium"], ["Math & Geometry", "Multiply Strings", "Medium"], ["Math & Geometry", "Detect Squares", "Medium"]].map(([t,n,d],i)=>({t,n,d,i})),topics=[...new Set(data.map(p=>p.t))],levels=['Easy','Medium','Hard'],key='algotrack250-v1',defaults=()=>({steps:[3,7,14,30,60],items:{}})
+let state=defaults(),page=0,saved=false,opened=new Set([topics[0]]),timer,day
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const date=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-'),today=()=>date(new Date()),parse=s=>new Date(s+'T12:00:00'),plus=(s,n)=>{let x=parse(s);x.setDate(x.getDate()+n);return date(x)},fmt=s=>parse(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',...(s.slice(0,4)!=today().slice(0,4)?{year:'numeric'}:{})})
+const get=i=>state.items[i]||{},edit=i=>state.items[i]??={},done=p=>!!get(p.i).solved,due=p=>get(p.i).next<=today(),count=a=>a.filter(done).length
+function tell(msg,sticky=false){clearTimeout(timer);$('toast').innerHTML=msg;$('toast').hidden=false;if(!sticky)timer=setTimeout(()=>$('toast').hidden=true,6500)}
+try{state=JSON.parse(localStorage.getItem(key))||defaults()}catch{tell('Storage unavailable. Export a backup before leaving.',true)}
+function persist(msg){try{localStorage.setItem(key,JSON.stringify(state));if(msg)tell(msg)}catch{tell('Changes only in memory. Export a backup before leaving.',true)}render()}
+function icon(k,title,action,active=false){return `<button class="icon ${active?'marked':''}" title="${title}" aria-label="${title}" onclick="${action}">${svg(k,active&&k==='save')}</button>`}
+function bar(n,total){return `<span class=track><i style="width:${100*n/total}%"></i></span>`}
+function moving(){return window.matchMedia?.('(prefers-reduced-motion: no-preference)').matches}
+function motion(el,frames,duration=300,delay=0){
+ if(el?.animate&&moving())el.animate(frames,{duration,delay,easing:'cubic-bezier(.2,.75,.25,1)',fill:'backwards'})
+}
+function enter(el,delay=0,x=0){
+ motion(el,[{opacity:0,transform:'translate('+x+'px,'+(x?0:10)+'px)'},{opacity:1,transform:'none'}],320,delay)
+}
+function pageMotion(){
+ if(!moving())return
+ enter(document.querySelector('.heading'))
+ motion(document.querySelector('.active'),[{borderColor:'transparent',opacity:.55},{borderColor:'#58dfbc',opacity:1}],280)
+ document.querySelectorAll('.cards .card,.notebook>*,#tools,#list>.queue,#list>.empty,#list>details').forEach((el,i)=>{if(i<8)enter(el,35+i*30)})
+ if(page===1)enter($('list'))
+}
+function snapshotProgress(){
+ if(page||!moving())return
+ return [...document.querySelectorAll('.ring,.levels .track i,details .track i')].reduce((map,el)=>{
+ let id=el.closest('details')?.id||el.className||el.parentNode.parentNode.className
+ map[id]=el.style.getPropertyValue(el.classList.contains('ring')?'--pct':'width')
+ return map
+ },{})
+}
+function updateProgress(before){
+ if(page||!moving())return
+ document.querySelectorAll('.ring,.levels .track i,details .track i').forEach(el=>{
+ let id=el.closest('details')?.id||el.className||el.parentNode.parentNode.className
+ let prop=el.classList.contains('ring')?'--pct':'width',end=el.style.getPropertyValue(prop),start=before?.[id]||'0%'
+ if(end===start)return
+ motion(el,[{[prop]:start},{[prop]:end}],560,before?0:100)
+ if(prop==='--pct'&&before)motion(el.querySelector('b'),[{transform:'scale(.9)',color:'#0aa483'},{transform:'scale(1)'}],420)
+ })
+}
+function feedback(i,selector){
+ if(!moving())return
+ let row=$('problem'+i)
+ motion(row?.querySelector(selector),[{transform:'scale(.7)'},{transform:'scale(1.2)',offset:.55},{transform:'scale(1)'}],320)
+ if(selector==='.check')motion(row,[{backgroundColor:'#d6f7eb'},{backgroundColor:'transparent'}],650)
+}
+function render(){
+ const prior=snapshotProgress()
+ day=today()
+ let n=count(data),r=data.filter(due).length
+ $('nav').innerHTML=`<div class=logo>${svg('logo')}AlgoTrack</div><div class=tabs>${['Problem tracker','Revision queue','Notes'].map((x,i)=>`<button class="${i===page?'active':''}" onclick="go(${i})">${svg(['list','repeat','note'][i])}${x} ${i===1&&r?'('+r+')':''}</button>`).join('')}</div><div class="flex push">${icon('backup','Backup and restore','backup()')}${icon('settings','Revision settings','settings()')}</div>`
+ $('overview').innerHTML=`<div class="heading flex"><h1>${['NeetCode 250','Revision queue','Notes'][page]}</h1><small class="push flex">${svg('calendar')}${new Date().toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}</small></div>`+(page?'':`
+ <div class=cards><div class="card progress"><div class=ring style="--pct:${n/2.5}%"><div><b>${+(n/2.5).toFixed(1)}%</b><small>Solved</small></div></div><div class=levels><h3 class=flex>Overall progress <span class=push>${n} <small>/ 250</small></span></h3>${levels.map(d=>{let a=data.filter(p=>p.d===d),v=count(a);return `<div class="flex ${d}"><label>${d}</label>${bar(v,a.length)}<span class=count>${v}<span class=muted> / ${a.length}</span></span></div>`}).join('')}</div></div>
+ <div class="card revision">${art}<h3 class=flex>${svg('repeat')} Revision queue</h3><p><strong>${r}</strong> due now</p><button class="btn mint" onclick="go(1)">${r?'Start revision':'View queue'} ${svg('arrow')}</button></div></div>`)
+ $('foot').textContent='Progress is saved in this browser · Export a backup to move your progress'
+ draw();updateProgress(prior)
+}
+function select(id,opts){return `<select aria-label="${opts[0]}" id=${id} onchange=draw()>${opts.map((v,i)=>`<option value="${i?v:''}">${v}</option>`).join('')}</select>`}
+function go(i){
+ if(i===2&&page===0&&$('topic').value)activeTopic=topics.indexOf($('topic').value)
+ noteSearch=''
+ page=i;saved=false
+ $('tools').innerHTML=i?'':`<h2>Problems</h2><div class=search>${svg('search')}<input id=q type=search aria-label="Search problems" placeholder="Search problems..." oninput=draw()></div>${select('topic',['All topics',...topics])}${select('level',['Difficulty',...levels])}${select('status',['Status','Unsolved','Solved','Due now','Completed'])}<button id=book title="Saved problems" class=btn onclick="saved=!saved;draw()">${svg('save')}<span>Saved</span></button>`
+ render();window.scrollTo(0,0);pageMotion()
+}
+function url(p){return 'https://leetcode.com/problems/'+p.n.toLowerCase().replace('pow(x, n)','powx-n').replace('sqrt(x)','sqrtx').replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')+'/'}
+function nameOf(p){return `<div class=name><button onclick="detail(${p.i})">${esc(p.n)}</button><a target=_blank rel=noopener href="${url(p)}" title="Open on LeetCode" aria-label="Open ${esc(p.n)} on LeetCode">${svg('external')}</a></div>`}
+function row(p){
+ let i=p.i,s=get(i)
+ return `<div class=row id="problem${i}"><button role=checkbox aria-checked="${done(p)}" aria-label="Solved · ${esc(p.n)}" title="${done(p)?'Mark unsolved':'Mark solved'}" class="check ${done(p)?'done':''}" onclick="toggleDone(${i})">${done(p)?svg('check'):''}</button>${nameOf(p)}<span class="badge ${p.d}">${p.d}</span><button style="text-align:left" class="${due(p)?'due':'muted'}" onclick="detail(${i})">${s.next?(due(p)?'Due · ':'')+fmt(s.next):s.solved?'Completed':'—'}</button>${icon('note',s.note?'Edit notes':'Add notes','detail('+i+')',!!s.note)}${icon('save',s.star?'Remove bookmark':'Bookmark','star('+i+')',s.star)}</div>`
+}
+let activeTopic=0, noteSearch=''
+function topicText(j){return state.topicNotes?.[topics[j]]??''}
+function topicList(){
+ let q=noteSearch.trim().toLowerCase()
+ $('topics').innerHTML=topics.map((t,j)=>{
+ let text=topicText(j)
+ if(!(t+' '+text).toLowerCase().includes(q))return ''
+ return `<button aria-pressed="${j===activeTopic}" onclick="chooseTopic(${j})"><span>${esc(t)}</span><i id="dot${j}" title="Has notes" ${text.trim()?'':'hidden'}></i></button>`
+ }).join('')||'<p class=hint>No matching topics</p>'
+}
+function chooseTopic(j){let shift=j-activeTopic;activeTopic=j;topicList();topicEditor();if(shift)enter($('paper'),0,Math.sign(shift)*10)}
+function topicEditor(){
+ let t=topics[activeTopic],group=data.filter(p=>p.t===t)
+ $('paper').innerHTML=`<div class="flex paperTitle"><span class=topic>${svg('note')}</span><div><h2 id=noteTitle>${esc(t)}</h2><small>${count(group)} of ${group.length} solved</small></div><button class="link push flex" onclick="go(0);$('topic').value=topics[activeTopic];draw()">Problems ${svg('arrow')}</button></div>
+ <textarea id=topicBody aria-labelledby=noteTitle placeholder="Write down patterns, code snippets, time complexities, or common mistakes for this topic…" oninput="saveTopic(this.value)"></textarea>
+ <div class="flex paperFoot"><small id=words></small><small class=push id=saveStatus role=status>Autosaves as you type</small></div>`
+ $('topicBody').value=topicText(activeTopic)
+ wordCount()
+}
+function wordCount(){
+ let n=(topicText(activeTopic).match(/\S+/g)||[]).length
+ $('words').textContent=n+' word'+(n===1?'':'s')
+}
+function saveTopic(value){
+ state.topicNotes??={}
+ state.topicNotes[topics[activeTopic]]=value
+ wordCount()
+ let dot=$('dot'+activeTopic)
+ if(dot)dot.hidden=!value.trim()
+ try{localStorage.setItem(key,JSON.stringify(state));$('saveStatus').textContent='Saved in this browser'}
+ catch{$('saveStatus').textContent='Unsaved · Export a backup before leaving'}
+}
+function notebook(){
+ $('list').innerHTML=`<div class=notebook><aside class=card><h3>Topics</h3><div class=search>${svg('search')}<input type=search id=findTopic placeholder="Search topics and notes" aria-label="Search topics and notes" oninput="noteSearch=this.value;topicList()"></div><div id=topics></div></aside><section class=card id=paper></section></div>`
+ $('findTopic').value=noteSearch
+ topicList();topicEditor()
+}
+function draw(){
+ if(page===2)return notebook()
+ if(page)return queue()
+ $('book').classList.toggle('chosen',saved);$('book').setAttribute('aria-pressed',saved)
+ let q=$('q').value.trim().toLowerCase(),t=$('topic').value,d=$('level').value,f=$('status').value,filter=!!(q||t||d||f||saved)
+ let a=data.filter(p=>(!t||p.t===t)&&(!d||p.d===d)&&(!saved||get(p.i).star)&&(!f||(f==='Unsolved'?!done(p):f==='Solved'?done(p):f==='Due now'?due(p):done(p)&&!get(p.i).next))&&(p.n+' '+p.t+' '+(get(p.i).note||'')).toLowerCase().includes(q))
+ $('list').innerHTML=topics.map((topic,j)=>{
+ let b=a.filter(p=>p.t===topic),all=data.filter(p=>p.t===topic),n=count(all)
+ if(!b.length)return ''
+ return `<details id="group${j}" ${filter||opened.has(topic)?'open':''} ${filter?'':'ontoggle="if(this.isConnected) remember('+j+',this.open)"'}><summary class=group><span class=topic>${svg('code')}</span>${topic}<span class=push></span>${bar(n,all.length)}<small>${n} / ${all.length}</small><span class=chev>${svg('down')}</span></summary><div class="row head"><span>Done</span><span>Problem</span><span>Difficulty</span><span>Next revision</span><span>Notes</span><span>Save</span></div>${b.map(row).join('')}</details>`
+ }).join('')||'<div class="card empty"><h3>No matching problems</h3><p>Try a different search or filter.</p><button class=btn onclick="go(0)">Clear filters</button></div>'
+}
+function remember(j,v){if(v)opened.add(topics[j]);else opened.delete(topics[j])}
+function star(i){edit(i).star=!get(i).star;persist();feedback(i,'.icon:last-child')}
+function schedule(i){
+ let s=get(i),days=state.steps[s.round]
+ s.next=days?plus(today(),days):null
+ persist(s.next?`Next revision · ${fmt(s.next)} <button onclick="calendar(${i})">Add to calendar</button>`:'Revision schedule completed')
+}
+function toggleDone(i){
+ let s=edit(i)
+ if(s.solved){if(s.round&&!confirm('Mark unsolved and clear revision history? Notes and bookmark will stay.'))return;delete s.solved;delete s.next;delete s.round;persist('Marked unsolved')}
+ else{s.solved=today();s.round=0;schedule(i)}
+ feedback(i,".check")
+}
+function queue(){
+ let a=data.filter(p=>get(p.i).next).sort((p,b)=>get(p.i).next.localeCompare(get(b.i).next)),r=a.filter(due)
+ function item(p){let s=get(p.i);return `<div class="card queue flex"><div>${nameOf(p)}<small>${p.t} · Revision ${s.round+1}</small></div><span class="${due(p)?'due':'muted'}">${s.next===today()?'Today':fmt(s.next)}</span>${icon('calendar','Download calendar reminder','calendar('+p.i+')')}${icon('note','Notes and schedule','detail('+p.i+')',!!s.note)}${due(p)?`<button class="btn primary" onclick="review(${p.i})">Mark revised</button>`:''}</div>`}
+ $('list').innerHTML=`<div class=flex><h2>Due now (${r.length})</h2><button class="push btn" onclick=settings()>${svg('settings')} Schedule</button></div><p class=hint>Review after ${state.steps.join(', ')} days, measured from each completed session.</p>${r.map(item).join('')||'<div class="card empty"><h3>You’re all caught up</h3><p>Mark a problem solved to schedule its first revision.</p><button class="btn primary" onclick="go(0)">Browse problems</button></div>'}<h2 style="margin-top:28px">Upcoming (${a.length-r.length})</h2><p class=hint>Use the calendar icon to download a reminder for the next review. Import it into your calendar for alerts.</p>${a.slice(r.length).map(item).join('')}`
+}
+function review(i){if(!due(data[i]))return;edit(i).round++;schedule(i);enter($('list'))}
+function dialog(title,body){
+ $('modal').innerHTML=`<div class=flex><h2>${esc(title)}</h2><span class=push></span>${icon('close','Close',"$('modal').close()")}</div>${body}`
+ $('modal').showModal()
+}
+function detail(i){
+ let p=data[i],s=get(i)
+ dialog(p.n,`<p class=hint>${p.t} · ${p.d}</p><a class="link flex" href="${url(p)}" target=_blank rel=noopener>Open on LeetCode ${svg('external')}</a>
+ <form id=editor><label for=notes>Notes</label><textarea id=notes placeholder="Approach, complexity, mistakes to revisit…">${esc(s.note||'')}</textarea>
+ ${s.solved?`<p class=hint>Solved ${fmt(s.solved)} · ${s.round} revisions completed</p><label for=next>Next revision</label><input type=date id=next value="${s.next||''}" min="1900-01-01" max="9999-12-31"><p class=hint>Clear the date to finish the schedule.</p>`:`<p class=hint>Mark solved to start revisions in ${state.steps[0]} days.</p>`}
+ <div class="flex actions">${!s.solved?'<button class=btn value=solve>Mark solved</button>':due(p)?'<button class=btn value=review>Mark revised</button>':''}<button class="btn primary push" value=save>Save changes</button></div></form>`)
+ $('editor').onsubmit=e=>{e.preventDefault();let action=e.submitter?.value;edit(i).note=$('notes').value.trim();$('modal').close()
+ if(action==='solve')toggleDone(i)
+ else if(action==='review')review(i)
+ else{if(s.solved){if(!s.next&&$('next').value)s.round=0;s.next=$('next').value||null}persist('Changes saved')}}
+}
+function validSteps(a){return Array.isArray(a)&&a.length>0&&a.length<=30&&a.every(x=>Number.isInteger(x)&&x>0&&x<=3650)}
+function settings(){
+ dialog('Revision schedule',`<form id=prefs><label for=intervals>Days between sessions</label><input id=intervals value="${state.steps.join(', ')}" required><p class=hint id=example></p><p class=hint>Each gap starts when you finish the previous session. Existing due dates stay in place. The new intervals apply when you solve or review a problem. After the last review, the schedule ends.</p><div class="flex actions"><button type=button class=link id=reset>Use defaults</button><button class="btn primary push">Save schedule</button></div></form>`)
+ let field=$('intervals'),read=()=>field.value.split(',').map(Number)
+ field.oninput=()=>{let a=read(),d=today();$('example').textContent=validSteps(a)?'If solved today and reviewed on time, the dates are '+a.map(n=>fmt(d=plus(d,n))).join(' → ')+'.':'Enter up to 30 comma-separated whole numbers from 1 to 3650.'}
+ $('reset').onclick=()=>{field.value=defaults().steps.join(', ');field.oninput()};field.oninput()
+ $('prefs').onsubmit=e=>{e.preventDefault();if(!validSteps(read()))return;state.steps=read();$('modal').close();persist('Revision schedule saved')}
+}
+function download(name,mime,text){
+ let el=document.createElement('a');el.href=URL.createObjectURL(new Blob([text],{type:mime}));el.download=name;document.body.append(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(el.href),60000)
+}
+function calendar(i){
+ let p=data[i],s=get(i);if(!s.next)return
+ let stamp=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',start=s.next.replaceAll('-','')
+ let title='Revise '+p.n.replaceAll(',',String.fromCharCode(92)+',')
+ download('revision-'+(i+1)+'.ics','text/calendar',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AlgoTrack//Revision//EN','BEGIN:VEVENT','UID:'+i+'-'+start+'@algotrack.local','DTSTAMP:'+stamp,'DTSTART:'+start+'T090000','DTEND:'+start+'T093000','SUMMARY:'+title,'DESCRIPTION:'+url(p),'BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0M','DESCRIPTION:'+title,'END:VALARM','END:VEVENT','END:VCALENDAR',''].map(l=>l.replace(/(.{73})(?=.)/g,'$1\r\n ')).join('\r\n'))
+}
+function backup(){dialog('Backup and restore',`<p class=hint>Progress, topic notes, problem notes and settings live in this browser on this device. Keep the app in the same location. Export before moving it or clearing browser data.</p><div class="flex actions"><button class="btn primary" onclick="download('AlgoTrack-'+today()+'.json','application/json',JSON.stringify(state))">Export backup</button><button class=btn onclick="$('file').click()">Restore backup</button></div>`)}
+$('file').onchange=async e=>{
+ let f=e.target.files[0];if(!f)return;e.target.value=''
+ try{
+ let x=JSON.parse(await f.text()),validDate=v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d$/.test(v)&&date(parse(v))===v
+ if(x.topicNotes!==undefined&&(!x.topicNotes||typeof x.topicNotes!=='object'||Array.isArray(x.topicNotes)||Object.entries(x.topicNotes).some(([k,v])=>!topics.includes(k)||typeof v!=='string')))throw Error()
+ if(!validSteps(x.steps)||!x.items||Array.isArray(x.items)||typeof x.items!=='object')throw Error()
+ for(let [k,v] of Object.entries(x.items)){
+ if(!data[k]||String(data[k].i)!==k||!v||typeof v!=='object'||Array.isArray(v)||('note'in v&&typeof v.note!=='string')||('star'in v&&typeof v.star!=='boolean')||('solved'in v?(!validDate(v.solved)||!Number.isSafeInteger(v.round)||v.round<0||(v.next!==null&&!validDate(v.next))):'next'in v||'round'in v))throw Error()
+ }
+ if(confirm('Replace current progress, notes and settings with this backup?')){state=x;$('modal').close();persist('Backup restored')}
+ }catch{alert('Invalid AlgoTrack backup. Your data is unchanged.')}
+}
+function refresh(){if(day!==today()&&page!==2)render()}
+window.addEventListener('focus',refresh);setInterval(refresh,30000)
+window.addEventListener('storage',e=>{if(e.key===key&&e.newValue){state=JSON.parse(e.newValue);$('modal').close();render();tell('Progress updated in another tab')}})
+go(0)
+</script></html>
